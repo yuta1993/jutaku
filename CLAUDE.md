@@ -26,7 +26,7 @@
 
 ```powershell
 # ロックファイルの有無で開いているか確認（必ず単一引用符で！下記の注意参照）
-Test-Path -LiteralPath 'C:\Users\nago yuta\Desktop\claude-pj\jutaku\~$住宅購入シミュレーション.xlsx'
+Test-Path -LiteralPath 'C:\Users\nago-y\Desktop\claude-pj\jutaku\~$住宅購入シミュレーション.xlsx'
 ```
 
 > ⚠️ **ロックファイルのパスは必ず単一引用符（'...'）で書くこと。**
@@ -111,12 +111,12 @@ PowerShell で展開して中の XML を直接読む。手順は以下の通り�
 読み取りは**必ず一度コピーしてからコピー側を展開する。**
 
 ```powershell
-$src = "C:\Users\nago yuta\Desktop\claude-pj\jutaku\住宅購入シミュレーション.xlsx"
-$tmp = "C:\Users\nago yuta\Desktop\claude-pj\jutaku\_copy.xlsx"
+$src = "C:\Users\nago-y\Desktop\claude-pj\jutaku\住宅購入シミュレーション.xlsx"
+$tmp = "C:\Users\nago-y\Desktop\claude-pj\jutaku\_copy.xlsx"
 Copy-Item $src $tmp -Force
-$dst = "C:\Users\nago yuta\Desktop\claude-pj\jutaku\_xlsx_extract"
+$dst = "C:\Users\nago-y\Desktop\claude-pj\jutaku\_xlsx_extract"
 # Remove-Item は変数パスだとガードにブロックされることがあるためリテラルで書く
-if (Test-Path $dst) { Remove-Item -Recurse -Force "C:\Users\nago yuta\Desktop\claude-pj\jutaku\_xlsx_extract" }
+if (Test-Path $dst) { Remove-Item -Recurse -Force "C:\Users\nago-y\Desktop\claude-pj\jutaku\_xlsx_extract" }
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 [System.IO.Compression.ZipFile]::ExtractToDirectory($tmp, $dst)
 ```
@@ -152,8 +152,8 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 読み終えたら一時ファイルを消す。
 
 ```powershell
-Remove-Item -Recurse -Force "C:\Users\nago yuta\Desktop\claude-pj\jutaku\_xlsx_extract" -ErrorAction SilentlyContinue
-Remove-Item -Force "C:\Users\nago yuta\Desktop\claude-pj\jutaku\_copy.xlsx" -ErrorAction SilentlyContinue
+Remove-Item -Recurse -Force "C:\Users\nago-y\Desktop\claude-pj\jutaku\_xlsx_extract" -ErrorAction SilentlyContinue
+Remove-Item -Force "C:\Users\nago-y\Desktop\claude-pj\jutaku\_copy.xlsx" -ErrorAction SilentlyContinue
 ```
 
 ※ `Remove-Item` は**リテラルパスで書く**こと。`Remove-Item -Recurse -Force $dst` のように
