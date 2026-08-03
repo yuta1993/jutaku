@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>26.8坪案 第5版 配置図（1階・2階）</title>
+<style>
+  @page { size: A4 portrait; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin:0; padding:0; background:#fff; color:#1c1a17;
+               font-family:"Yu Gothic UI","Yu Gothic","Meiryo",sans-serif; }
+  .page { width:210mm; height:297mm; box-sizing:border-box;
+          padding:9mm 8mm 7mm; display:flex; flex-direction:column;
+          page-break-after:always; break-after:page; background:#fff; }
+  .page:last-child { page-break-after:auto; break-after:auto; }
+  .hd { display:flex; justify-content:space-between; align-items:baseline;
+        border-bottom:1px solid #b9b2a6; padding-bottom:2.2mm; margin-bottom:2.5mm; gap:7mm; }
+  .hd .t  { font-size:10.5pt; font-weight:700; letter-spacing:.01em; white-space:nowrap; }
+  .hd .s  { font-size:7.6pt; color:#6a635a; text-align:right; white-space:nowrap; }
+  .fig { flex:1; min-height:0; }
+  .fig svg { width:100%; height:100%; display:block; }
+  .ft { border-top:1px solid #b9b2a6; margin-top:2.5mm; padding-top:2.2mm;
+        font-size:7.1pt; color:#5f594f; line-height:1.55; display:flex;
+        justify-content:space-between; gap:6mm; }
+  .ft .l { flex:1 1 auto; }
+  .ft .r { flex:0 0 auto; text-align:right; white-space:nowrap; }
+  b { color:#1c1a17; }
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1 : 1階 ================= -->
+<div class="page">
+  <div class="hd">
+    <div class="t">名護様 住宅新築プラン　26.8坪案［第5版］　配 置 図 ─ 1 階</div>
+    <div class="s">敷地：南風原町字大名360-1（2号地）／ 163.70㎡（49.5坪）<br>1/100 相当　2026-08-02</div>
+  </div>
+  <div class="fig">
+<svg viewBox="-2400 -3400 14700 23100" xmlns="http://www.w3.org/2000/svg"
+     font-family="'Yu Gothic UI','Yu Gothic','Meiryo',sans-serif">
+  <defs>
+    <pattern id="deck" width="230" height="230" patternUnits="userSpaceOnUse">
+      <rect width="230" height="230" fill="#efe9dd"/>
+      <path d="M0,0 H230" stroke="#c2b7a2" stroke-width="18"/>
+    </pattern>
+    <pattern id="porch" width="303" height="303" patternUnits="userSpaceOnUse">
+      <rect width="303" height="303" fill="#eeeae2"/>
+      <path d="M0,0 H303 M0,0 V303" stroke="#c7bfb0" stroke-width="16"/>
+    </pattern>
+    <pattern id="appr" width="455" height="455" patternUnits="userSpaceOnUse">
+      <rect width="455" height="455" fill="#ece8df"/>
+      <path d="M0,0 H455 M0,0 V455" stroke="#cdc5b6" stroke-width="18"/>
+    </pattern>
+    <pattern id="park" width="320" height="320" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="320" height="320" fill="#eceae5"/>
+      <path d="M0,0 V320" stroke="#d3cfc6" stroke-width="26"/>
+    </pattern>
+    <pattern id="lawn" width="360" height="360" patternUnits="userSpaceOnUse">
+      <rect width="360" height="360" fill="#e6ecdb"/>
+      <path d="M90,270 L90,190 M180,300 L180,215 M270,265 L270,185" stroke="#b9c9a1" stroke-width="26" fill="none"/>
+    </pattern>
+    <pattern id="geya" width="300" height="300" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="300" height="300" fill="#f1eee7"/>
+      <path d="M0,0 V300" stroke="#cfc8bb" stroke-width="24"/>
+    </pattern>
+    <g id="car">
+      <rect x="375" y="200" width="1750" height="4600" rx="300" fill="#ffffff" stroke="#8a847a" stroke-width="36"/>
+      <rect x="600" y="1150" width="1300" height="2250" rx="140" fill="none" stroke="#a09a90" stroke-width="30"/>
+      <path d="M660,700 H1840 M660,4300 H1840" stroke="#a09a90" stroke-width="30" fill="none"/>
+      <path d="M375,1450 H190 M2125,1450 H2310" stroke="#8a847a" stroke-width="32" fill="none"/>
+    </g>
+    <style>
+      .fl   { fill:#f4f2ed; }
+      .wall { fill:none; stroke:#1e1c19; stroke-width:115; stroke-linecap:square; stroke-linejoin:miter; }
+      .part { fill:none; stroke:#33302b; stroke-width:70; stroke-linecap:square; }
+      .thin { fill:none; stroke:#6f6a62; stroke-width:38; }
+      .open { fill:none; stroke:#f4f2ed; stroke-width:130; stroke-linecap:butt; }
+      .doa  { fill:none; stroke:#9a948a; stroke-width:30; stroke-dasharray:90 70; }
+      .doma { fill:#e6e1d6; }
+      .furn { fill:#fff; stroke:#8a847a; stroke-width:34; }
+      .rm   { font-size:250px; text-anchor:middle; fill:#141210; }
+      .rm2  { font-size:210px; text-anchor:middle; fill:#141210; }
+      .rm3  { font-size:170px; text-anchor:middle; fill:#3a352f; }
+      .out  { font-size:260px; text-anchor:middle; fill:#2f4a2c; }
+      .out2 { font-size:200px; text-anchor:middle; fill:#55524b; }
+      .ttl  { font-size:400px; text-anchor:middle; fill:#141210; font-weight:700; letter-spacing:.06em; }
+      .dim  { fill:none; stroke:#8d867c; stroke-width:16; }
+      .dimt { font-size:200px; text-anchor:middle; fill:#5f594f; }
+      .bnd  { fill:none; stroke:#3c3a35; stroke-width:34; stroke-dasharray:520 110 80 110; }
+      .stall{ fill:none; stroke:#9a948a; stroke-width:40; stroke-dasharray:210 130; }
+      .road { fill:none; stroke:#9a948a; stroke-width:26; stroke-dasharray:400 90 60 90; }
+      .ghost{ fill:none; stroke:#a8a196; stroke-width:60; stroke-dasharray:260 150; }
+    </style>
+  </defs>
+
+  <text class="ttl" x="4918" y="-2100">配 置 図（1 階）　敷地 163.70 ㎡（49.5 坪）</text>
+
+  <path d="M0,0 H9836 V14777 L2993,17556 L0,17911 Z" fill="#f3f1ec"/>
+
+  <path d="M150,750 H3410 V6970 H2500 V9700 H150 Z" fill="url(#lawn)" stroke="#b6c39f" stroke-width="30"/>
+  <text class="out" x="1700" y="3600">庭（芝・植栽）</text>
+  <text class="out2" x="1700" y="3900">約 27 ㎡</text>
+
+  <rect x="3410" y="0" width="5460" height="600" fill="#f0e4ea" stroke="#d9c3ce" stroke-width="24"/>
+  <text class="out2" x="6140" y="430">北側後退 600（犬走り）</text>
+
+  <rect x="500"  y="11300" width="2500" height="5000" fill="url(#park)"/>
+  <rect class="stall" x="500"  y="11300" width="2500" height="5000"/>
+  <use href="#car" x="500" y="11300"/>
+  <text class="out2" x="1750" y="11120">駐車① 2,500 × 5,000</text>
+
+  <rect x="3150" y="11300" width="2500" height="5000" fill="url(#park)"/>
+  <rect class="stall" x="3150" y="11300" width="2500" height="5000"/>
+  <use href="#car" x="3150" y="11300"/>
+  <text class="out2" x="4400" y="11120">駐車② 2,500 × 5,000</text>
+
+  <rect x="7050" y="8300" width="2500" height="5000" fill="url(#park)"/>
+  <rect class="stall" x="7050" y="8300" width="2500" height="5000"/>
+  <use href="#car" x="7050" y="8300"/>
+  <text class="out2" x="8300" y="13660">駐車③ 2,500 × 5,000</text>
+
+  <path d="M5750,10610 H7050 V15909 L5750,16437 Z" fill="url(#appr)" stroke="#c3bbac" stroke-width="30"/>
+  <text class="out2" x="6400" y="14000" transform="rotate(-90 6400 14000)">アプローチ</text>
+
+  <!-- 建物 1階 -->
+  <g transform="translate(2500,600)">
+    <rect x="1820" y="9100" width="2730" height="910" fill="url(#porch)" stroke="#8a847a" stroke-width="40"/>
+    <text class="rm3" x="3185" y="9620">ポーチ 2.48㎡</text>
+    <path class="fl" d="M910,0 H6370 V7280 H4550 V9100 H0 V6370 H910 Z"/>
+    <path class="doma" d="M2730,7280 H4550 V9100 H2730 Z"/>
+    <rect x="910" y="910" width="910" height="2730" fill="url(#deck)"/>
+    <path class="wall" d="M910,0 H6370 V7280 H4550 V9100 H0 V6370 H910 Z"/>
+    <path class="part" d="M910,910 H1820 M1820,910 V3640 M910,3640 H1820"/>
+    <path class="part" d="M4095,0 V1820 M4095,1820 H6370"/>
+    <path class="part" d="M910,4550 H2730 M2730,4550 V6370"/>
+    <path class="part" d="M910,6370 H6370"/>
+    <path class="part" d="M1820,6370 V7280 M4550,6370 V7280"/>
+    <path class="part" d="M0,7280 H4550"/>
+    <path class="part" d="M1820,7280 V9100 M2730,7280 V9100 M3640,7280 V9100"/>
+    <g class="open">
+      <path d="M4550,1820 H5200"/><path d="M2730,5580 V6250"/>
+      <path d="M2860,6370 H3830"/><path d="M5200,6370 H5850"/>
+      <path d="M1820,6500 V7150"/><path d="M1950,7280 H2600"/><path d="M2860,7280 H3510"/>
+      <path d="M3640,7700 V8680"/><path d="M400,7280 H1400"/><path d="M1820,1400 V3100"/>
+      <path d="M2900,9100 H3470"/>
+    </g>
+    <path class="doa" d="M2900,9100 H3470 M1820,1400 V3100"/>
+    <g class="thin">
+      <path d="M1365,4550 V6370"/>
+      <path d="M1365,5460 H2730"/>
+      <path d="M1638,4550 V6370 M1911,4550 V6370 M2184,4550 V6370 M2457,4550 V6370"/>
+    </g>
+    <text class="rm3" x="2520" y="6000">UP</text>
+    <rect class="furn" x="3900" y="2730" width="650" height="2550"/>
+    <rect class="thin" fill="#fff" x="4030" y="3100" width="390" height="620" rx="40"/>
+    <circle class="thin" fill="none" cx="4160" cy="4560" r="90"/>
+    <circle class="thin" fill="none" cx="4300" cy="4560" r="90"/>
+    <rect class="furn" x="5460" y="2730" width="910" height="910"/>
+    <rect class="furn" x="5720" y="3640" width="650" height="1820"/>
+    <text class="rm3" x="5915" y="3260">冷</text>
+    <text class="rm3" x="5005" y="3120" transform="rotate(-90 5005 3120)">対面キッチン</text>
+    <rect class="furn" x="200" y="8100" width="1420" height="800" rx="90"/>
+    <rect class="thin" fill="none" x="2275" y="1200" width="1365" height="910" rx="60"/>
+    <rect class="thin" fill="none" x="2850" y="3700" width="950" height="1500" rx="60"/>
+    <text class="rm"  x="3050" y="2400">LDK</text>
+    <text class="rm2" x="3050" y="2720">(15.3帖)</text>
+    <text class="rm2" x="5230" y="830">洋室</text>
+    <text class="rm2" x="5230" y="1120">(2.5帖)</text>
+    <text class="rm3" x="1365" y="2275" transform="rotate(-90 1365 2275)">ウッドデッキ 2.48㎡</text>
+    <text class="rm2" x="3185" y="6900">ホール</text>
+    <text class="rm3" x="910"  y="6790">洗面脱衣室</text>
+    <text class="rm3" x="910"  y="7050">（洗濯機置場）</text>
+    <text class="rm3" x="5460" y="6790">パントリー</text>
+    <text class="rm3" x="5460" y="7050">(1.0帖)</text>
+    <text class="rm2" x="910"  y="7800">浴室</text>
+    <text class="rm3" x="910"  y="8040">UB1616</text>
+    <text class="rm2" x="2275" y="8280">トイレ</text>
+    <text class="rm2" x="3185" y="8280">玄関</text>
+    <text class="rm3" x="4095" y="8100">シューズ</text>
+    <text class="rm3" x="4095" y="8330">クローク</text>
+    <text class="rm3" x="4095" y="8560">(1.0帖)</text>
+  </g>
+
+  <path class="bnd" d="M0,0 H9836 V14777 L2993,17556 L0,17911 Z"/>
+  <path class="road" d="M-400,19750 L3100,19180 L10500,16350"/>
+  <text class="out2" x="6600" y="17250">南 側 　前 面 道 路（原図の一点鎖線より）</text>
+  <g fill="#3c3a35">
+    <circle cx="0" cy="0" r="70"/><circle cx="9836" cy="0" r="70"/>
+    <circle cx="9836" cy="14777" r="70"/><circle cx="2993" cy="17556" r="70"/>
+    <circle cx="0" cy="17911" r="70"/>
+  </g>
+
+  <g class="dim">
+    <path d="M0,-700 H9836 M0,-820 V-580 M2500,-820 V-580 M8870,-820 V-580 M9836,-820 V-580"/>
+    <path d="M0,-1500 H9836 M0,-1620 V-1380 M9836,-1620 V-1380"/>
+  </g>
+  <text class="dimt" x="1250" y="-760">2,500</text>
+  <text class="dimt" x="5685" y="-760">6,370（建物）</text>
+  <text class="dimt" x="9353" y="-760">966</text>
+  <text class="dimt" x="4918" y="-1560">9,836（敷地 北側）</text>
+
+  <g class="dim">
+    <path d="M-800,0 V17911 M-920,0 H-680 M-920,600 H-680 M-920,9700 H-680 M-920,17911 H-680"/>
+    <path d="M-1700,0 V17911 M-1820,0 H-1580 M-1820,17911 H-1580"/>
+  </g>
+  <text class="dimt" x="-800" y="300"   transform="rotate(-90 -800 300)">600</text>
+  <text class="dimt" x="-800" y="5150"  transform="rotate(-90 -800 5150)">9,100（建物）</text>
+  <text class="dimt" x="-800" y="13800" transform="rotate(-90 -800 13800)">8,211（南の空き）</text>
+  <text class="dimt" x="-1700" y="8955" transform="rotate(-90 -1700 8955)">17,911（敷地 西側）</text>
+
+  <g class="dim">
+    <path d="M10650,0 V14777 M10530,0 H10770 M10530,600 H10770 M10530,7880 H10770 M10530,14777 H10770"/>
+    <path d="M11550,0 V14777 M11430,0 H11670 M11430,14777 H11670"/>
+  </g>
+  <text class="dimt" x="10650" y="300"   transform="rotate(-90 10650 300)">600</text>
+  <text class="dimt" x="10650" y="4240"  transform="rotate(-90 10650 4240)">7,280</text>
+  <text class="dimt" x="10650" y="11330" transform="rotate(-90 10650 11330)">6,897</text>
+  <text class="dimt" x="11550" y="7388"  transform="rotate(-90 11550 7388)">14,777（敷地 東側）</text>
+
+  <g class="dim"><path d="M0,18650 H2993 M0,18530 V18770 M2993,18530 V18770"/></g>
+  <text class="dimt" x="1496" y="19000">2,993</text>
+
+  <g transform="translate(11400,-1100)">
+    <circle cx="0" cy="0" r="380" fill="none" stroke="#8d867c" stroke-width="30"/>
+    <path d="M0,-330 L170,300 L0,120 L-170,300 Z" fill="#5f594f"/>
+    <text class="dimt" x="470" y="-230">N</text>
+  </g>
+</svg>
+  </div>
+  <div class="ft">
+    <div class="l">
+      <b>1階 46.37㎡（14.0坪）</b>　<b>［第5版の変更］洋室 2.5帖を北東角へ移動</b>（北・東の2面採光／LDK側にドア）。<b>階段を90°回転</b>し、上り口をキッチン・ダイニング側（東）に変更。<br>
+      LDK 15.3帖／浴室 UB1616・洗面脱衣・トイレは南〜南西に集約（第3版から変更なし）。面積・外周・敷地配置は第4版と同一です。<br>
+      緑＝庭（約27㎡）／斜線＝駐車 2,500×5,000×3台／格子＝アプローチ・ポーチ／桃色帯＝北側後退600／一点鎖線＝敷地境界。<br>
+      建蔽率 28.3%（限度60%）・容積率 52.6%（限度200%）。※ポーチは屋根形状により建築面積に算入される場合あり。
+    </div>
+    <div class="r">
+      敷地 163.70㎡ / 49.5坪<br>
+      延べ床 86.12㎡ / 26.1坪<br>
+      ＋ポーチ ＝ 26.8坪<br>
+      <span style="color:#9b5a3c">検討スケッチ（要 設計室確認）</span>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PAGE 2 : 2階 ================= -->
+<div class="page">
+  <div class="hd">
+    <div class="t">名護様 住宅新築プラン　26.8坪案［第5版］　配 置 図 ─ 2 階</div>
+    <div class="s">敷地：南風原町字大名360-1（2号地）／ 163.70㎡（49.5坪）<br>1/100 相当　2026-08-02</div>
+  </div>
+  <div class="fig">
+<svg viewBox="-2400 -3400 14700 23100" xmlns="http://www.w3.org/2000/svg"
+     font-family="'Yu Gothic UI','Yu Gothic','Meiryo',sans-serif">
+
+  <text class="ttl" x="4918" y="-2900">配 置 図（2 階）　2階 39.75 ㎡（12.0 坪）・総二階</text>
+
+  <path d="M0,0 H9836 V14777 L2993,17556 L0,17911 Z" fill="#f3f1ec"/>
+
+  <!-- 1階の外構は参考表示（淡く） -->
+  <g opacity="0.45">
+    <path d="M150,750 H3410 V6970 H2500 V9700 H150 Z" fill="url(#lawn)" stroke="#b6c39f" stroke-width="30"/>
+    <rect x="500"  y="11300" width="2500" height="5000" fill="url(#park)"/>
+    <rect class="stall" x="500"  y="11300" width="2500" height="5000"/>
+    <use href="#car" x="500" y="11300"/>
+    <rect x="3150" y="11300" width="2500" height="5000" fill="url(#park)"/>
+    <rect class="stall" x="3150" y="11300" width="2500" height="5000"/>
+    <use href="#car" x="3150" y="11300"/>
+    <rect x="7050" y="8300" width="2500" height="5000" fill="url(#park)"/>
+    <rect class="stall" x="7050" y="8300" width="2500" height="5000"/>
+    <use href="#car" x="7050" y="8300"/>
+    <path d="M5750,10610 H7050 V15909 L5750,16437 Z" fill="url(#appr)" stroke="#c3bbac" stroke-width="30"/>
+    <rect x="1820" y="9700" width="2730" height="910" fill="url(#porch)" stroke="#8a847a" stroke-width="40"
+          transform="translate(2500,0)"/>
+  </g>
+  <text class="out2" x="1750" y="10900">駐車・庭は1階と共通（参考）</text>
+
+  <rect x="3410" y="0" width="5460" height="600" fill="#f0e4ea" stroke="#d9c3ce" stroke-width="24"/>
+  <text class="out2" x="6140" y="430">北側後退 600（犬走り）</text>
+
+  <!-- 下屋（1階のみの部分） -->
+  <path d="M2500,7880 H7050 V9700 H2500 Z" fill="url(#geya)" stroke="#b9b2a5" stroke-width="50"/>
+  <text class="out2" x="4775" y="8700">下 屋（1階のみ・玄関／浴室の上）</text>
+  <text class="out2" x="4775" y="8980">4,550 × 1,820</text>
+
+  <!-- 1階外形（点線） -->
+  <path class="ghost" d="M3410,600 H8870 V7880 H7050 V9700 H2500 V6970 H3410 Z"/>
+
+  <!-- 建物 2階 -->
+  <g transform="translate(2500,600)">
+    <rect class="fl" x="910" y="0" width="5460" height="7280"/>
+    <rect class="wall" x="910" y="0" width="5460" height="7280"/>
+    <path class="part" d="M3640,0 V2730"/>
+    <path class="part" d="M910,2730 H6370"/>
+    <path class="part" d="M2730,2730 V3640 M4550,2730 V3640"/>
+    <path class="part" d="M910,3640 H6370"/>
+    <path class="part" d="M2730,3640 V7280 M3640,3640 V7280"/>
+    <path class="part" d="M910,4550 H2730 M910,6370 H2730"/>
+    <g class="open">
+      <path d="M2860,2730 H3510"/><path d="M3770,2730 H4420"/><path d="M1300,2730 H1950"/>
+      <path d="M5330,2730 H5980"/><path d="M2860,3640 H3510"/><path d="M2730,3770 V4420"/>
+      <path d="M2730,4700 V5350"/><path d="M2730,6500 V7150"/><path d="M3640,4900 V5550"/>
+    </g>
+    <g class="thin">
+      <path d="M1365,4550 V6370"/>
+      <path d="M1365,5460 H2730"/>
+      <path d="M1638,4550 V6370 M1911,4550 V6370 M2184,4550 V6370 M2457,4550 V6370"/>
+    </g>
+    <text class="rm3" x="2520" y="5090">DN</text>
+    <rect class="thin" fill="none" x="4600" y="4000" width="1400" height="1900" rx="60"/>
+    <text class="rm2" x="2275" y="1250">子供室②</text>
+    <text class="rm2" x="2275" y="1550">(4.5帖)</text>
+    <text class="rm2" x="5005" y="1250">子供室①</text>
+    <text class="rm2" x="5005" y="1550">(4.5帖)</text>
+    <text class="rm3" x="1820" y="3260">CL 1.0帖</text>
+    <text class="rm3" x="3640" y="3260">廊下</text>
+    <text class="rm3" x="5460" y="3260">CL 1.0帖</text>
+    <text class="rm3" x="1820" y="4180">WIC 1.0帖</text>
+    <text class="rm2" x="1820" y="6900">トイレ</text>
+    <text class="rm"  x="5005" y="6500">寝室</text>
+    <text class="rm2" x="5005" y="6820">(6.0帖)</text>
+  </g>
+
+  <path class="bnd" d="M0,0 H9836 V14777 L2993,17556 L0,17911 Z"/>
+  <path class="road" d="M-400,19750 L3100,19180 L10500,16350"/>
+  <text class="out2" x="6600" y="17250">南 側 　前 面 道 路（原図の一点鎖線より）</text>
+  <g fill="#3c3a35">
+    <circle cx="0" cy="0" r="70"/><circle cx="9836" cy="0" r="70"/>
+    <circle cx="9836" cy="14777" r="70"/><circle cx="2993" cy="17556" r="70"/>
+    <circle cx="0" cy="17911" r="70"/>
+  </g>
+
+  <!-- 上の寸法：2階の割付 / 離れ / 敷地 -->
+  <g class="dim">
+    <path d="M3410,-700 H8870 M3410,-820 V-580 M6140,-820 V-580 M8870,-820 V-580"/>
+    <path d="M0,-1500 H9836 M0,-1620 V-1380 M3410,-1620 V-1380 M8870,-1620 V-1380 M9836,-1620 V-1380"/>
+    <path d="M0,-2300 H9836 M0,-2420 V-2180 M9836,-2420 V-2180"/>
+  </g>
+  <text class="dimt" x="4775" y="-760">2,730</text>
+  <text class="dimt" x="7505" y="-760">2,730</text>
+  <text class="dimt" x="1705" y="-1560">3,410</text>
+  <text class="dimt" x="6140" y="-1560">5,460 ＝ 910 × 6（2階）</text>
+  <text class="dimt" x="9353" y="-1560">966</text>
+  <text class="dimt" x="4918" y="-2360">9,836（敷地 北側）</text>
+
+  <!-- 左の寸法 -->
+  <g class="dim">
+    <path d="M-800,0 V17911 M-920,0 H-680 M-920,600 H-680 M-920,7880 H-680 M-920,9700 H-680 M-920,17911 H-680"/>
+    <path d="M-1700,0 V17911 M-1820,0 H-1580 M-1820,17911 H-1580"/>
+  </g>
+  <text class="dimt" x="-800" y="300"   transform="rotate(-90 -800 300)">600</text>
+  <text class="dimt" x="-800" y="4240"  transform="rotate(-90 -800 4240)">7,280 ＝ 910 × 8（2階）</text>
+  <text class="dimt" x="-800" y="8790"  transform="rotate(-90 -800 8790)">1,820（下屋）</text>
+  <text class="dimt" x="-800" y="13800" transform="rotate(-90 -800 13800)">8,211（南の空き）</text>
+  <text class="dimt" x="-1700" y="8955" transform="rotate(-90 -1700 8955)">17,911（敷地 西側）</text>
+
+  <!-- 右の寸法：2階の割付 -->
+  <g class="dim">
+    <path d="M10650,0 V14777 M10530,0 H10770 M10530,600 H10770 M10530,3330 H10770 M10530,4240 H10770 M10530,7880 H10770 M10530,14777 H10770"/>
+    <path d="M11550,0 V14777 M11430,0 H11670 M11430,14777 H11670"/>
+  </g>
+  <text class="dimt" x="10650" y="300"   transform="rotate(-90 10650 300)">600</text>
+  <text class="dimt" x="10650" y="1965"  transform="rotate(-90 10650 1965)">2,730</text>
+  <text class="dimt" x="10650" y="3785"  transform="rotate(-90 10650 3785)">910</text>
+  <text class="dimt" x="10650" y="6060"  transform="rotate(-90 10650 6060)">3,640</text>
+  <text class="dimt" x="10650" y="11330" transform="rotate(-90 10650 11330)">6,897</text>
+  <text class="dimt" x="11550" y="7388"  transform="rotate(-90 11550 7388)">14,777（敷地 東側）</text>
+
+  <g class="dim"><path d="M0,18650 H2993 M0,18530 V18770 M2993,18530 V18770"/></g>
+  <text class="dimt" x="1496" y="19000">2,993</text>
+
+  <g transform="translate(11400,-1100)">
+    <circle cx="0" cy="0" r="380" fill="none" stroke="#8d867c" stroke-width="30"/>
+    <path d="M0,-330 L170,300 L0,120 L-170,300 Z" fill="#5f594f"/>
+    <text class="dimt" x="470" y="-230">N</text>
+  </g>
+</svg>
+  </div>
+  <div class="ft">
+    <div class="l">
+      <b>2階 39.75㎡（12.0坪）</b>　子供室①② 各4.5帖＋CL 1.0帖／寝室 6.0帖／WIC 1.0帖／トイレは南西角（1階 洗面脱衣室の真上＝配管がまとまる）。<br>
+      <b>［第5版］階段は1階と同じく90°回転</b>（東西方向の折り返し・踊り場は西側）。2階の昇降口は廊下側（東）に移動しています。<br>
+      2階（5,460×7,280）は<b>すべて1階の上に載る総二階</b>。オーバーハングなし。太点線＝1階の外形、斜線＝下屋（1階のみ：玄関・浴室・トイレの上）。<br>
+      駐車・庭・アプローチは1階と同じものを淡く参考表示しています（2階には存在しません）。
+    </div>
+    <div class="r">
+      敷地 163.70㎡ / 49.5坪<br>
+      1階 46.37㎡ ＋ 2階 39.75㎡<br>
+      延べ床 86.12㎡ / 26.1坪<br>
+      <span style="color:#9b5a3c">検討スケッチ（要 設計室確認）</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
